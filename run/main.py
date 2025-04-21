@@ -45,11 +45,11 @@ def load_models():
         device = get_device()
         print(f"Using device: {device}")
         
-        vqvae = torch.load(VQVAE_PATH, map_location=device)
-        monai_cond = torch.load(MONAI_COND_PATH, map_location=device)
-        gpt_cond = torch.load(NANOGPT_COND_PATH, map_location=device)
-        monai_uncond = torch.load(MONAI_UNCOND_PATH, map_location=device)
-        gpt_uncond = torch.load(NANOGPT_UNCOND_PATH, map_location=device)
+        vqvae = torch.load(VQVAE_PATH, map_location=device,weights_only=False)
+        monai_cond = torch.load(MONAI_COND_PATH, map_location=device,weights_only=False)
+        gpt_cond = torch.load(NANOGPT_COND_PATH, map_location=device,weights_only=False)
+        monai_uncond = torch.load(MONAI_UNCOND_PATH, map_location=device,weights_only=False)
+        gpt_uncond = torch.load(NANOGPT_UNCOND_PATH, map_location=device,weights_only=False)
 
         models = {
             'conditional': {
