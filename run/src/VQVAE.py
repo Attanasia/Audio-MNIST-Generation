@@ -1,3 +1,4 @@
+
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
@@ -172,7 +173,7 @@ class VQVAE(pl.LightningModule):
         in_channels=2,
         hidden_dim=128,
         num_res_blocks=2,
-        codebook_dim=32,
+        codebook_dim=16,
         codebook_slots=256,
         KL_coeff=0.001,
         CL_coeff=0.1,

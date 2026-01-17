@@ -14,7 +14,7 @@ from src.TransformerMonai import *
 
 if __name__ == '__main__':
     # Hyperparameters and setup
-    epochs = 100
+    epochs = 20
     MONAI_TRANSFORMER_MODEL_PATH = f'saved_models/MONAI_Transformer_epochs_{epochs}.pt'
     device = 'cuda:1' if torch.cuda.is_available() else 'cpu'
     VQVAE_PATH = 'saved_models/vqvae_monai.pth'
@@ -27,7 +27,7 @@ if __name__ == '__main__':
     learning_rate = 1e-4
 
     # Load VQVAE model
-    vqvae_model = torch.load(VQVAE_PATH).to(device)
+    vqvae_model = torch.load(VQVAE_PATH,weights_only=False).to(device)
     vqvae_model.eval()  # Ensure VQVAE is in eval mode
 
     # Initialize transformer model

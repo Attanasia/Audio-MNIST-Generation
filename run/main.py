@@ -39,8 +39,8 @@ def load_models():
         VQVAE_PATH = 'saved_models/vqvae_monai.pth'
         MONAI_COND_PATH = 'saved_models/MONAI_Cond2_Transformer_epochs_50.pt'
         NANOGPT_COND_PATH = 'saved_models/NanoGPT_Cond2_Transformer_epochs_50.pt'
-        MONAI_UNCOND_PATH = 'saved_models/MONAI_Transformer_epochs_50.pt'
-        NANOGPT_UNCOND_PATH = 'saved_models/NanoGPT_Transformer_epochs_50.pt'
+        MONAI_UNCOND_PATH = 'saved_models/MONAI_Transformer_epochs_20.pt'
+        NANOGPT_UNCOND_PATH = 'saved_models/NanoGPT_Transformer_epochs_20.pt'
         
         device = get_device()
         print(f"Using device: {device}")

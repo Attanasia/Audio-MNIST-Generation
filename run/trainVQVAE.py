@@ -125,7 +125,7 @@ class VQVAETrainer:
             os.makedirs('saved_models')
 
         
-        torch.save(self.model, 'saved_models/vqvae_monai.pth')
+        torch.save(self.model, 'saved_models/vqvae_monai_cw16.pth')
 
         #self.model = torch.load('saved_models/vqvae.pth')
 

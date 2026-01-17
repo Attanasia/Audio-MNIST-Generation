@@ -14,8 +14,8 @@ class VQVAE(pl.LightningModule):
         upsample_parameters=((2, 4, 1, 1, 0), (2, 4, 1, 1, 0)),
         num_channels=(256, 256),
         num_res_channels=(256, 256),
-        num_embeddings=256,
-        embedding_dim=32,
+        num_embeddings=16,
+        embedding_dim=256,
         learning_rate=1e-4,
         weight_decay=1e-5
     ):
